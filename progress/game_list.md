@@ -14,7 +14,7 @@
 | <p align="center">✅</p> | <p align="center">✅</p> | [Pokémon Ruby](../pokemon-teams/ruby.md) | Game Boy Advance |
 | <p align="center">✅</p> | <p align="center">✅</p> | [Pokémon Sapphire](../pokemon-teams/sapphire.md) | Game Boy Advance |
 | <p align="center">✅</p> | <p align="center">✅</p> | [Pokémon Emerald](../pokemon-teams/emerald.md) | Game Boy Advance |
-| <p align="center">✅</p> | <p align="center">❌</p> | [Pokémon Fire Red](../pokemon-teams/firered.md) | Game Boy Advance |
+| <p align="center">✅</p> | <p align="center">✅</p> | [Pokémon Fire Red](../pokemon-teams/firered.md) | Game Boy Advance |
 | <p align="center">✅</p> | <p align="center">✅</p> | [Pokémon Leaf Green](../pokemon-teams/leafgreen.md) | Game Boy Advance |
 | <p align="center">❌</p> | <p align="center">❌</p> | Pokémon Diamond | DS |
 | <p align="center">❌</p> | <p align="center">❌</p> | Pokémon Pearl | DS |
@@ -29,7 +29,7 @@
 | <p align="center">❌</p> | <p align="center">❌</p> | Pokémon Y | 3DS |
 | <p align="center">✅</p> | <p align="center">✅</p> | Pokémon Omega Ruby | 3DS |
 | <p align="center">❌</p> | <p align="center">❌</p> | Pokémon Alpha Sapphire | 3DS |
-| <p align="center">✅</p> | <p align="center">❌</p> | Pokémon Sun | 3DS |
+| <p align="center">✅</p> | <p align="center">✅</p> | Pokémon Sun | 3DS |
 | <p align="center">✅</p> | <p align="center">❌</p> | Pokémon Moon | 3DS |
 | <p align="center">✅</p> | <p align="center">✅</p> | Pokémon Ultra Sun | 3DS |
 | <p align="center">❌</p> | <p align="center">❌</p> | Pokémon Ultra Moon | 3DS |
